@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unsubscribe | Outset Venture</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <header class="py-6 px-8 shadow-sm bg-white">
+    <div class="text-3xl font-semibold tracking-tight max-w-4xl mx-auto">
+      <a href="/"><span class="text-blue-900">Outset</span><span class="text-yellow-500">Venture</span></a>
+    </div>
+  </header>
+
+  <main class="max-w-lg mx-auto py-16 px-6">
+    <h1 class="text-3xl font-bold text-blue-900 mb-4">Unsubscribe</h1>
+    <p class="text-gray-600 mb-8">
+      Enter your email address below to unsubscribe from future outreach emails from Outset Venture.
+    </p>
+
+    <form action="https://formspree.io/f/mjyrjwdp" method="POST" class="space-y-6">
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-2" for="email">Email Address</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          required 
+          placeholder="you@company.com"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-900 focus:border-transparent bg-white">
+      </div>
+
+      <button type="submit" class="w-full bg-blue-900 text-white font-semibold py-3 rounded-lg hover:bg-blue-800 transition">
+        Unsubscribe
+      </button>
+    </form>
+
+    <p class="text-sm text-gray-500 mt-8">
+      You will be removed from our outreach list. This does not affect any domain inquiries you may have submitted.
+    </p>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm mt-12">
+    © 2026 Outset Venture
+  </footer>
+
+</body>
+</html>
